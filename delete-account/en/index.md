@@ -25,7 +25,6 @@ Deleted right away:
 
 - Account information (account identifier, email address)
 - Cloud backups (manuscripts, planning notes, work settings, writing records) and their earlier versions
-- Remaining review credits, practice-check counts, review job numbers
 
 Deleted automatically after a set period. These contain no manuscripts and no email address:
 
@@ -33,7 +32,5 @@ Deleted automatically after a set period. These contain no manuscripts and no em
 |---|---|
 | Server access logs | 30 days |
 | Backup file access logs | 1 year |
-| Recovery copy of the review credit ledger | up to 35 days |
-| Reports (the account identifier is deleted right away) | 1 year |
 
 See the [Privacy Policy](../../privacy/en/) for details.

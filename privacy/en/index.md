@@ -15,8 +15,8 @@ Effective date: 2026-12-06
 | Topic | Summary |
 |---|---|
 | Collection | If you do not sign in, the Operator collects no personal information. Everything, manuscripts included, is stored only on your device. |
-| Transfer to servers | Only the information required by a feature you use yourself (cloud backup, AI episode review, AI exercise check) is transmitted. |
-| AI training | Your manuscripts are not used to train AI models. |
+| Transfer to servers | Only the information required by a feature you use yourself (cloud backup) is transmitted. |
+| AI training | Your manuscripts are not sent to any AI service and are not used to train AI models. |
 | Advertising and analytics | The Service uses no advertising or usage-analytics tools. Personal information is neither sold nor used for advertising. |
 | Deletion | You may delete your backup and your account within the Service at any time. |
 
@@ -24,11 +24,9 @@ Effective date: 2026-12-06
 
 The Operator processes personal information for the following purposes. Personal information is not used for any other purpose; if a purpose changes, the Operator will take the necessary measures, such as obtaining separate consent under Article 18 of the Act.
 
-1. Identifying members and managing accounts: sign-in, verification, and linking backups and review usage to an account
+1. Identifying members and managing accounts: sign-in, verification, and linking backups to an account
 2. Providing cloud backup: storing and restoring manuscripts and planning notes
-3. Providing AI episode reviews and AI exercise checks: producing the results, keeping count of usage, and crediting purchases
-4. Handling reports and preventing abuse: receiving and handling reports about AI-generated results
-5. Operating the Service securely: security, and identifying and responding to errors and abuse
+3. Operating the Service securely: security, and identifying and responding to errors and abuse
 
 ## Article 2 (Personal Information Processed)
 
@@ -39,10 +37,6 @@ The Operator processes the minimum personal information required to provide the 
 | Using the Service without signing in | None (manuscripts, settings and records are stored only on the device) | — |
 | Signing in | The account identifier and email address provided by Apple or Google | Identifying members and managing accounts |
 | Using cloud backup | Manuscripts, planning notes (characters, threads, arcs and so on), work settings, writing records | Providing cloud backup |
-| Requesting an AI episode review | The selected episode's manuscript, the logline, the promise to readers, and the cast, thread and arc cards | Providing AI episode reviews |
-| Requesting an AI exercise check | That lesson's exercise, its self-check items and the answer you wrote | Providing AI exercise checks |
-| Using or purchasing reviews | Reviews remaining, exercise checks used per lesson, review job identifiers, purchase confirmation information | Keeping count of usage; crediting purchases |
-| Reporting a review or an exercise check | The reason, the note you provide, the account identifier | Handling reports and preventing abuse |
 | Connecting to the server (generated automatically) | IP address, account identifier, date and time, feature used, result | Operating the Service securely |
 
 1. Payments are processed by the Apple App Store and Google Play. The Operator does not collect payment instrument information such as card numbers.
@@ -58,9 +52,6 @@ The Operator processes and retains personal information within the period prescr
 |---|---|
 | Account identifier, email address | Until the account is deleted |
 | Cloud backup | Until the backup or the account is deleted. The backup is kept as dated copies. Every copy of the last 24 hours, one copy a day for the 30 days before that, and the most recent copy of each device regardless of age are kept; other copies, and manuscript files that no copy uses, are cleared away by the Service. A cleared file is retained as a previous version for 30 days for recovery. |
-| Content transmitted for a review or an exercise check, and the results | Not stored on the Operator's servers. Retained by the AI model provider for up to 30 days (Article 7). |
-| Reviews remaining, exercise checks used, review job identifiers | Until the account is deleted. A review job identifier is retained for 29 days at most. |
-| Reports | One year. If the account is deleted, the account identifier is deleted immediately. |
 | Server access records | 30 days |
 | Records of access to backup files (including file paths that contain the account identifier) | One year |
 
@@ -69,10 +60,8 @@ Information that must be preserved under applicable law is stored separately fro
 ## Article 4 (Procedure and Method of Destruction)
 
 1. The Operator destroys personal information without delay when it is no longer necessary, for example when the retention period has expired or the purpose of processing has been achieved.
-2. When you delete your account, the cloud backup (including previous versions), the reviews remaining, the count of exercise checks, review job identifiers and account information are destroyed immediately. The following are not destroyed immediately:
+2. When you delete your account, the cloud backup (including previous versions) and account information are destroyed immediately. The following are not destroyed immediately:
    - Server access records and records of access to backup files are destroyed automatically when the periods in Article 3 expire. These records contain neither manuscripts nor email addresses.
-   - The recovery copy of the review ledger is destroyed within 35 days at most.
-   - For a review not yet collected that remains with the AI model provider, the Operator requests its deletion, or its cancellation if it is still in progress. What remains with the provider is destroyed within 30 days at most.
 3. Personal information stored as electronic files is destroyed by a method that makes recovery impossible.
 
 ## Article 5 (Provision to Third Parties)
@@ -86,25 +75,12 @@ The Operator entrusts the processing of personal information as follows in order
 | Processor | Entrusted work | Items |
 |---|---|---|
 | Amazon Web Services, Inc. | Server operation, sign-in processing, backup storage | All items in Article 2 |
-| Anthropic, PBC | Producing AI episode reviews and AI exercise checks | The manuscript and planning notes transmitted with a review request; the exercise, self-check items and answer transmitted with an exercise check request |
 
 In accordance with Article 26 of the Act, the Operator confirms that its agreements with the processors address the processors' responsibilities, including the prohibition of processing for purposes other than the entrusted work and measures to ensure security. Any change to the entrusted work or the processors will be disclosed through this Privacy Policy without delay.
 
 ## Article 7 (Overseas Transfer)
 
-The Operator transfers personal information overseas as follows. Information processed by Amazon Web Services, Inc. is stored in the Republic of Korea (Seoul region) and is not transferred overseas.
-
-| Item | Details |
-|---|---|
-| Recipient | Anthropic, PBC (privacy@anthropic.com) |
-| Country | The United States and other countries where Anthropic operates servers |
-| Items transferred | The manuscript and planning notes transmitted with a review request; the exercise, self-check items and answer transmitted with an exercise check request |
-| Time and method of transfer | Transmitted over an encrypted connection at the time you request an episode review or an exercise check |
-| Recipient's purpose of use | Producing the review and the exercise check. Only a service whose terms exclude training AI models on customer content is used. |
-| Retention and use period | Up to 30 days; longer if the content is classified as a usage policy violation. |
-| How to refuse, and the effect | Nothing is transferred unless you request an episode review or an exercise check. If you do not, those features are unavailable, while the rest of the Service remains fully usable. |
-
-Each time, the Operator displays what is about to be transmitted and obtains your confirmation.
+The Operator does not transfer personal information overseas. Information processed by Amazon Web Services, Inc. is stored in the Republic of Korea (Seoul region).
 
 ## Article 8 (Rights and Obligations of Data Subjects and Legal Representatives, and How to Exercise Them)
 
